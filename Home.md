@@ -147,5 +147,8 @@ Wenn alles exportiert wurde sehen sie das erstellte File
 </ERP2EMC>
 
 
+![grafik](https://github.com/user-attachments/assets/bb5cd04d-11ea-4603-8056-7fcc25b8999b)
+
+
 
 
