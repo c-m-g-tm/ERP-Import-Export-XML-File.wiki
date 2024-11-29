@@ -84,6 +84,10 @@ Beispiel:
 5  CYCL DEF 247 BEZUGSPUNKT SETZEN ~
     Q339=+1    ;BEZUGSPUNKT-NUMMER
 
+
+![grafik](https://github.com/user-attachments/assets/3c663c29-cf00-47bc-bf33-a511ee8f1ae3)
+
+
 Wird hier abgelegt:
 
 ![grafik](https://github.com/user-attachments/assets/679bb518-97f6-4a1c-8b6d-8869d76e584c)
